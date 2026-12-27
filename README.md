@@ -21,7 +21,7 @@ To enable the intros, run `omarchy theme bg intro enable`. Hyprland animations m
 | Wallpaper | Scene | Intro |
 | --- | --- | --- |
 | [Elder](backgrounds/1-elder.webp) | A colossal weeping cherry tree glows on a dark hill. | The light rises from the trunk to the crown. [Play](backgrounds/intros/1-elder.mp4) |
-| [Raft](backgrounds/2-raft.webp) | An empty rowing boat rests on a carpet of petals in a castle moat. | The boat drifts in with its oil lamp and comes to rest. [Play](backgrounds/intros/2-raft.mp4) |
+| [Raft](backgrounds/2-raft.webp) | An empty rowing boat rests on a carpet of petals in a castle moat. | The flame of the oil lamp grows and lights the bow while petals fall. [Play](backgrounds/intros/2-raft.mp4) |
 | [Teahouse](backgrounds/3-teahouse.webp) | A tea house stands on a rock pillar above a sea of rose fog. | The fog flows through the valley and a lamp goes on in the window. [Play](backgrounds/intros/3-teahouse.mp4) |
 | [Ember Moon](backgrounds/4-ember-moon.webp) | An enormous salmon moon stands behind a snow peak. | The moon rises from behind the peak and lights the river. [Play](backgrounds/intros/4-ember-moon.mp4) |
 | [Wanderer](backgrounds/5-wanderer.webp) | A traveler in a straw hat looks into bright mist between old cherry trees. | The traveler walks in along the path and stops. [Play](backgrounds/intros/5-wanderer.mp4) |
