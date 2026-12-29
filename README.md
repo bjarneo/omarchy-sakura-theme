@@ -28,6 +28,8 @@ To enable the intros, run `omarchy theme bg intro enable`. Hyprland animations m
 
 Each WebP image measures 6144 × 3456 pixels. Each H.264 intro runs for 5.25 seconds at 3840 × 2160 and 24 frames per second.
 
+For a wide screen, open [Pristine](https://bjarneo.github.io/pristine/#elder), select a wallpaper and open **Download**. Each wallpaper has a 21:9 file of 5160 × 2160 pixels and a 32:9 file of 7680 × 2160 pixels.
+
 ## Preview
 
 [![Sakura with Cliamp, Pixeltop and btop on the Ember Moon wallpaper](preview.png)](preview.png)
